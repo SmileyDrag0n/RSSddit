@@ -6,6 +6,9 @@
 
 This is a simple and minimalistic Rainmeter skin with Reddit RSS feed, Karma meter, Twitch live and some add-ons
 
+>[!CAUTION]
+>Reddit shut down RSS feeds in legacy format recently, the fix is in the development. Once tested, I will update the skin. Thank you for patience!
+
 ## Features
 
 - Clean-looking Karma meter
