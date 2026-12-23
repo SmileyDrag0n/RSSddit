@@ -7,7 +7,21 @@
 This is a simple and minimalistic Rainmeter skin with Reddit RSS feed, Karma meter, Twitch live and some add-ons
 
 >[!CAUTION]
->Reddit shut down RSS feeds in legacy format recently, the fix is in the development. Once tested, I will update the skin. Thank you for patience!
+>**RSSddit is discontinued.**
+>
+>In November 2026 Reddit shut down its RSS feeds, including private ones, and offered no replacement. This skin was built entirely around those feeds, so there is nothing left for it to read.
+>
+>**Why not just fix it?**
+>- **It's not a format change.** The feeds are gone, so a new parser wouldn't help.
+>- **The `.json` pages now require a login**, which Rainmeter's WebParser doesn't support. The Karma meter relied on one of these pages too.
+>- **The API is closing.** Reddit stopped accepting new access requests on October 31, 2026, and public access ends in March 2027.
+>- **Scraping or using login cookies** would be fragile and could get your account blocked.
+>
+>The Twitch Live panel doesn't depend on Reddit, so this change doesn't affect it. It will be moved to the project of its own.
+>
+>*It may be possible that I'll rewrite the RSS using WebView2 plugin, but it will be unofficial way of reading feeds and will require login. For now, I don't have time to work on this.*
+>
+>The code stays here for anyone who finds it useful. I may come back to the idea in a different form someday. Thanks to everyone who used it, and especially to [@hiimkir](https://github.com/hiimkir) for all the testing!
 
 ## Features
 
